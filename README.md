@@ -1,12 +1,25 @@
 # TaskFlow
 
+![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-Express-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![JWT](https://img.shields.io/badge/Auth-JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)
+
 Full-stack Kanban task management application built with **React**, **Node.js**, **Express**, **PostgreSQL**, and **JWT authentication**.
 
 A collaborative project management tool where users can create projects, organize tasks on a Kanban board, track progress, and manage team collaboration.
 
 ## 🚀 Live Demo
 
-> Deployed on Render + Vercel
+> Deployed on Render (API) + Vercel (Client)
+
+## 📸 Screenshots
+
+> Login & Register • Dashboard stats • Kanban board with drag columns • Project management
+
+## 🛠️ Tech Stack
 
 ## 🛠️ Tech Stack
 
