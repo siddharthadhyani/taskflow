@@ -99,6 +99,34 @@ docker-compose up --build
 | PATCH | /api/tasks/:id | Update task |
 | DELETE | /api/tasks/:id | Delete task |
 
+## 🚀 Deployment (Render)
+
+TaskFlow is deployed on **Render** with a free PostgreSQL database.
+
+### One-click deploy
+
+1. Push this repo to GitHub
+2. Go to [Render Dashboard](https://dashboard.render.com) → **New +** → **Blueprint**
+3. Connect your GitHub repo `siddharthadhyani/taskflow`
+4. Render will detect `render.yaml` and provision:
+   - `taskflow-db` (PostgreSQL)
+   - `taskflow-server` (Node.js web service)
+   - `taskflow-client` (static site)
+5. Click **Apply** — your app is live!
+
+### Manual deploy
+
+**Backend (Render Web Service):**
+- Root directory: `server`
+- Build command: `npm install && npm run migrate`
+- Start command: `npm start`
+- Env vars: `DATABASE_URL`, `JWT_SECRET`, `CLIENT_URL`, `NODE_ENV=production`
+
+**Frontend (Render Static Site):**
+- Root directory: `client`
+- Build command: `npm install && npm run build`
+- Env var: `VITE_API_URL=https://taskflow-server.onrender.com/api`
+
 ## 📄 License
 
 MIT
