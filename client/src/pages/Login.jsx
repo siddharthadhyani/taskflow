@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import api from '../api';
-import { Mail, Lock, LockKey, ArrowRight } from 'lucide-react';
+import { Mail, Lock, Key, ArrowRight } from 'lucide-react';
 
 export default function Login() {
   const [form, setForm] = useState({ email: '', password: '' });
@@ -32,7 +32,7 @@ export default function Login() {
         <div className="card mx-auto">
           <div className="text-center mb-6">
             <div className="w-10 h-10 rounded-lg bg-brand-100 flex items-center justify-center mx-auto mb-3">
-              <LockKey className="w-5 h-5 text-brand-600" />
+              <Key className="w-5 h-5 text-brand-600" />
             </div>
             <h2 className="text-2xl font-bold text-slate-900">Welcome back</h2>
             <p className="text-slate-500 text-sm">Sign in to your TaskFlow account</p>

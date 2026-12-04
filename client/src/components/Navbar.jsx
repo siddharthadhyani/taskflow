@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
-import { Logo, Menu, X, User, LogOut } from 'lucide-react';
+import { Layout, Menu, X, User, LogOut } from 'lucide-react';
 
 export default function Navbar() {
   const { user, logout } = useAuth();
@@ -12,7 +12,7 @@ export default function Navbar() {
     <nav className="sticky top-0 z-50 bg-white/80 backdrop-blur border-b border-slate-200">
       <div className="flex items-center justify-between px-4 py-3">
         <div className="flex items-center gap-2">
-          <Logo className="h-6 w-6 text-brand-600" />
+          <Layout className="h-6 w-6 text-brand-600" />
           <span className="font-bold text-brand-600 tracking-tight">TaskFlow</span>
         </div>
 
